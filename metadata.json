@@ -1,0 +1,6 @@
+{
+  "name": "EZ Student Information System",
+  "description": "Comprehensive multi-school Student Information System for Ethiopian KG, Primary, and Middle-Level schools featuring bilingual Amharic/English support, Ethiopian curriculum report cards, monthly fee tracking, Excel/Google Sheets sync, and A4 PDF generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

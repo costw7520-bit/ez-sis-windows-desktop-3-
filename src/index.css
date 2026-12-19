@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sis-deep-blue-black: #060E22;
+    --sis-void-blue-black: #030712;
+    --sis-white: #FFFFFF;
+    --sis-off-white: #F9FAFB;
+    --sis-gray-light: #E5E7EB;
+    --sis-gray-mid: #9CA3AF;
+    --sis-gray-dark: #4B5563;
+    --sis-black: #000000;
+    --sis-charcoal: #09090B;
+  }
+
+  html, body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Ethiopic', system-ui, -apple-system, sans-serif;
+    font-weight: 700;
+    color: #000000;
+    background-color: #F9FAFB;
+    max-width: 100%;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  *, *::before, *::after {
+    font-weight: inherit;
+    box-sizing: border-box;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: 900;
+    text-wrap: balance;
+  }
+
+  input, select, textarea, button, th, td, label, span, p, a, div {
+    font-weight: 700;
+  }
+
+  strong, b {
+    font-weight: 900;
+  }
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', 'Noto Sans Ethiopic', monospace;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Score column strict center-aligned & extra-bold rule */
+.score-cell-bold {
+  text-align: center !important;
+  font-weight: 800 !important;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom crisp scrollbars in 4-color palette */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E5E7EB;
+}
+::-webkit-scrollbar-thumb {
+  background: #4B5563;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #060E22;
+}
+
+/* A4 Print & PDF Container */
+.a4-sheet {
+  width: 210mm;
+  min-height: 297mm;
+  background: #FFFFFF;
+  color: #000000;
+  box-sizing: border-box;
+}
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 8mm;
+  }
+
+  html, body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-root {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  .a4-sheet {
+    width: 100% !important;
+    min-height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .a4-sheet:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}

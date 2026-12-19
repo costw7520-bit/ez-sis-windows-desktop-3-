@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="EZ Student Information System">
+  <rect width="512" height="512" rx="96" fill="#060E22" />
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#FFFFFF" stroke-width="14" />
+  <path d="M256 82 L404 148 L256 214 L108 148 Z" fill="#FFFFFF" />
+  <path d="M168 188 L168 238 C168 258 208 276 256 276 C304 276 344 258 344 238 L344 188 L256 227 Z" fill="#E5E7EB" />
+  <rect x="386" y="156" width="14" height="72" rx="7" fill="#FFFFFF" />
+  <circle cx="393" cy="236" r="12" fill="#FFFFFF" />
+  <text x="256" y="388" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="112" letter-spacing="6" fill="#FFFFFF">EZ</text>
+  <text x="256" y="446" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="900" font-size="40" letter-spacing="8" fill="#E5E7EB">SIS</text>
+</svg>
